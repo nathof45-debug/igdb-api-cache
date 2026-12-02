@@ -174,11 +174,17 @@
     ],
     "genres": [
       "Puzzle",
-      "Adventure"
+      "Role-playing (RPG)",
+      "Simulator",
+      "Adventure",
+      "Indie"
     ],
     "genre_ids": [
       9,
-      31
+      12,
+      13,
+      31,
+      32
     ],
     "developers": [
       "Windup Games"
@@ -193,18 +199,18 @@
       57363
     ],
     "languages": [
-      "Korean",
-      "Russian",
-      "Chinese (Simplified)",
       "Japanese",
-      "French",
-      "Italian",
-      "Spanish (Spain)",
       "Ukrainian",
-      "Portuguese (Brazil)",
-      "German",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
       "English",
-      "Chinese (Traditional)"
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Korean",
+      "German",
+      "Italian",
+      "Russian",
+      "French"
     ],
     "release_dates": [
       {
@@ -293,19 +299,19 @@
       423
     ],
     "languages": [
-      "Korean",
-      "Russian",
-      "Chinese (Simplified)",
-      "Turkish",
-      "Japanese",
-      "French",
-      "Italian",
-      "Spanish (Spain)",
       "Polish",
-      "Portuguese (Brazil)",
-      "German",
+      "Japanese",
+      "Turkish",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
       "English",
-      "Chinese (Traditional)"
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Korean",
+      "German",
+      "Italian",
+      "Russian",
+      "French"
     ],
     "release_dates": [
       {
@@ -369,25 +375,25 @@
       17111
     ],
     "languages": [
-      "Turkish",
-      "Swedish",
-      "Finnish",
-      "Italian",
-      "Polish",
       "Ukrainian",
-      "Portuguese (Portugal)",
-      "German",
-      "Chinese (Traditional)",
-      "Japanese",
-      "Korean",
-      "Russian",
       "Chinese (Simplified)",
-      "Dutch",
-      "Portuguese (Brazil)",
-      "English",
-      "Danish",
+      "Spanish (Spain)",
+      "Korean",
       "French",
-      "Spanish (Spain)"
+      "Japanese",
+      "Dutch",
+      "Danish",
+      "Portuguese (Portugal)",
+      "Turkish",
+      "Chinese (Traditional)",
+      "Swedish",
+      "German",
+      "Italian",
+      "Russian",
+      "Polish",
+      "English",
+      "Portuguese (Brazil)",
+      "Finnish"
     ],
     "release_dates": [
       {
@@ -440,11 +446,13 @@
     "pop_score": null,
     "platforms": [
       "Linux",
-      "PC (Microsoft Windows)"
+      "PC (Microsoft Windows)",
+      "Mac"
     ],
     "platform_ids": [
       3,
-      6
+      6,
+      14
     ],
     "genres": [
       "Simulator",
@@ -601,19 +609,19 @@
       42466
     ],
     "languages": [
-      "Korean",
-      "Russian",
-      "Chinese (Simplified)",
-      "Turkish",
       "Japanese",
-      "French",
-      "Italian",
+      "Turkish",
+      "Ukrainian",
+      "Chinese (Simplified)",
+      "English",
+      "Portuguese (Brazil)",
       "Spanish (Spain)",
       "Thai",
-      "Ukrainian",
-      "Portuguese (Brazil)",
+      "Korean",
       "German",
-      "English"
+      "Italian",
+      "Russian",
+      "French"
     ],
     "release_dates": [
       {
@@ -750,14 +758,14 @@
       19006
     ],
     "languages": [
-      "Korean",
-      "Russian",
       "Japanese",
-      "French",
       "Polish",
+      "English",
       "Portuguese (Brazil)",
+      "Korean",
       "German",
-      "English"
+      "Russian",
+      "French"
     ],
     "release_dates": [
       {
@@ -819,19 +827,19 @@
       39660
     ],
     "languages": [
-      "Korean",
-      "Russian",
       "Turkish",
-      "Chinese (Simplified)",
-      "Japanese",
-      "French",
-      "Italian",
-      "Spanish (Spain)",
       "Polish",
-      "Portuguese (Brazil)",
-      "German",
+      "Japanese",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
       "English",
-      "Chinese (Traditional)"
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Korean",
+      "German",
+      "Italian",
+      "Russian",
+      "French"
     ],
     "release_dates": [
       {
@@ -905,9 +913,9 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "English",
+      "Japanese",
       "Spanish (Spain)",
-      "Japanese"
+      "English"
     ],
     "release_dates": [
       {
@@ -986,11 +994,11 @@
       294
     ],
     "languages": [
-      "French",
+      "English",
       "Spanish (Spain)",
-      "Spanish (Mexico)",
       "German",
-      "English"
+      "Spanish (Mexico)",
+      "French"
     ],
     "release_dates": [
       {
@@ -1087,23 +1095,23 @@
       54891
     ],
     "languages": [
-      "Korean",
-      "Russian",
-      "Chinese (Simplified)",
-      "Turkish",
       "Japanese",
-      "French",
-      "Swedish",
-      "Finnish",
-      "Italian",
-      "Spanish (Spain)",
       "Polish",
-      "Spanish (Mexico)",
+      "Turkish",
       "Ukrainian",
-      "Portuguese (Brazil)",
-      "German",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
       "English",
-      "Chinese (Traditional)"
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Swedish",
+      "Korean",
+      "German",
+      "Spanish (Mexico)",
+      "Italian",
+      "Russian",
+      "French",
+      "Finnish"
     ],
     "release_dates": [
       {
@@ -1205,15 +1213,15 @@
       46073
     ],
     "languages": [
-      "Korean",
-      "Chinese (Simplified)",
       "Japanese",
-      "French",
-      "Spanish (Spain)",
-      "Portuguese (Brazil)",
-      "German",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
       "English",
-      "Chinese (Traditional)"
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Korean",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -1301,13 +1309,13 @@
       48816
     ],
     "languages": [
-      "Korean",
-      "Chinese (Simplified)",
       "Japanese",
-      "French",
-      "German",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
       "English",
-      "Chinese (Traditional)"
+      "Korean",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -1382,20 +1390,20 @@
       58915
     ],
     "languages": [
-      "Korean",
-      "Russian",
-      "Chinese (Simplified)",
-      "Dutch",
-      "Turkish",
       "Japanese",
-      "French",
-      "Italian",
-      "Spanish (Spain)",
       "Polish",
-      "Thai",
+      "Turkish",
+      "Chinese (Simplified)",
+      "English",
       "Portuguese (Brazil)",
+      "Dutch",
+      "Spanish (Spain)",
+      "Thai",
+      "Korean",
       "German",
-      "English"
+      "Italian",
+      "Russian",
+      "French"
     ],
     "release_dates": [
       {
