@@ -1,5 +1,65 @@
 [
   {
+    "id": 308033,
+    "name": "Night Machine",
+    "cover": {
+      "id": 610516,
+      "image_id": "cod32s"
+    },
+    "rating": null,
+    "first_release_date": 1796169600,
+    "hypes": 3,
+    "status": null,
+    "follows": null,
+    "themes": [
+      18
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Strategy",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      15,
+      31,
+      32
+    ],
+    "developers": [
+      "Cooler Games"
+    ],
+    "developer_ids": [
+      57703
+    ],
+    "publishers": [
+      "Caketown Interactive"
+    ],
+    "publisher_ids": [
+      62305
+    ],
+    "languages": [
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 2,
+        "date": 1796169600,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      }
+    ]
+  },
+  {
     "id": 314449,
     "name": "Hela: Of Mice & Magic",
     "cover": {
@@ -50,18 +110,18 @@
       57363
     ],
     "languages": [
-      "Korean",
-      "Japanese",
-      "English",
-      "French",
-      "Portuguese (Brazil)",
-      "Ukrainian",
-      "Italian",
-      "Chinese (Traditional)",
       "Spanish (Spain)",
-      "Chinese (Simplified)",
+      "Japanese",
+      "Korean",
+      "Russian",
+      "French",
       "German",
-      "Russian"
+      "Portuguese (Brazil)",
+      "Italian",
+      "English",
+      "Ukrainian",
+      "Chinese (Traditional)",
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -235,19 +295,19 @@
       423
     ],
     "languages": [
-      "Korean",
+      "Spanish (Spain)",
       "Japanese",
-      "English",
       "French",
+      "Korean",
+      "Russian",
+      "German",
       "Portuguese (Brazil)",
       "Italian",
+      "Polish",
+      "English",
       "Turkish",
       "Chinese (Traditional)",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "German",
-      "Polish",
-      "Russian"
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -311,25 +371,25 @@
       17111
     ],
     "languages": [
-      "Dutch",
       "Italian",
-      "Spanish (Spain)",
-      "German",
-      "Danish",
-      "Japanese",
       "English",
-      "Ukrainian",
-      "Chinese (Simplified)",
-      "Polish",
-      "Russian",
-      "French",
-      "Turkish",
       "Finnish",
-      "Korean",
-      "Swedish",
-      "Portuguese (Brazil)",
+      "Ukrainian",
       "Chinese (Traditional)",
-      "Portuguese (Portugal)"
+      "Swedish",
+      "Dutch",
+      "Spanish (Spain)",
+      "Korean",
+      "Danish",
+      "French",
+      "German",
+      "Portuguese (Brazil)",
+      "Turkish",
+      "Japanese",
+      "Portuguese (Portugal)",
+      "Russian",
+      "Polish",
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -543,19 +603,19 @@
       42466
     ],
     "languages": [
-      "Korean",
+      "Spanish (Spain)",
       "Japanese",
-      "English",
       "French",
+      "Russian",
+      "Korean",
+      "German",
       "Portuguese (Brazil)",
-      "Ukrainian",
+      "English",
+      "Thai",
       "Italian",
       "Turkish",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "German",
-      "Thai",
-      "Russian"
+      "Ukrainian",
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -692,14 +752,14 @@
       19006
     ],
     "languages": [
-      "Korean",
       "Japanese",
-      "English",
       "French",
-      "Portuguese (Brazil)",
+      "Korean",
+      "Russian",
       "German",
-      "Polish",
-      "Russian"
+      "Portuguese (Brazil)",
+      "English",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -761,19 +821,19 @@
       39660
     ],
     "languages": [
-      "Korean",
-      "Japanese",
-      "English",
-      "French",
-      "Portuguese (Brazil)",
-      "Italian",
-      "Turkish",
-      "Chinese (Traditional)",
       "Spanish (Spain)",
-      "Chinese (Simplified)",
+      "Japanese",
+      "Korean",
+      "French",
+      "Russian",
       "German",
       "Polish",
-      "Russian"
+      "English",
+      "Italian",
+      "Portuguese (Brazil)",
+      "Turkish",
+      "Chinese (Traditional)",
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -805,6 +865,72 @@
         "status": 6,
         "platform_name": "PlayStation 5",
         "platform_id": 167
+      }
+    ]
+  },
+  {
+    "id": 286226,
+    "name": "Emery Hearts",
+    "cover": {
+      "id": 566001,
+      "image_id": "coc4q9"
+    },
+    "rating": null,
+    "first_release_date": 1793836800,
+    "hypes": 3,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "platform_ids": [
+      6,
+      14
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      12,
+      31,
+      32
+    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "Spanish (Spain)",
+      "Japanese",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 2,
+        "date": 1796169600,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 11,
+        "d": 5,
+        "date": 1793836800,
+        "status": 6,
+        "platform_name": "Mac",
+        "platform_id": 14
       }
     ]
   },
@@ -862,11 +988,11 @@
       294
     ],
     "languages": [
-      "English",
-      "Spanish (Mexico)",
-      "French",
       "Spanish (Spain)",
-      "German"
+      "French",
+      "German",
+      "English",
+      "Spanish (Mexico)"
     ],
     "release_dates": [
       {
@@ -963,23 +1089,23 @@
       54891
     ],
     "languages": [
-      "Korean",
+      "Spanish (Spain)",
       "Japanese",
-      "English",
-      "Swedish",
       "French",
+      "Russian",
+      "Korean",
+      "German",
+      "Polish",
+      "English",
+      "Finnish",
       "Portuguese (Brazil)",
-      "Spanish (Mexico)",
-      "Ukrainian",
       "Italian",
       "Turkish",
+      "Ukrainian",
       "Chinese (Traditional)",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "German",
-      "Russian",
-      "Polish",
-      "Finnish"
+      "Swedish",
+      "Spanish (Mexico)",
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -1081,15 +1207,15 @@
       46073
     ],
     "languages": [
-      "Korean",
-      "Japanese",
-      "English",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Traditional)",
       "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "German"
+      "Japanese",
+      "French",
+      "Korean",
+      "German",
+      "Portuguese (Brazil)",
+      "English",
+      "Chinese (Traditional)",
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -1121,6 +1247,188 @@
         "status": 6,
         "platform_name": "Mac",
         "platform_id": 14
+      }
+    ]
+  },
+  {
+    "id": 259708,
+    "name": "The Great Villainess: Strategy of Lily",
+    "cover": {
+      "id": 426212,
+      "image_id": "co94v8"
+    },
+    "rating": null,
+    "first_release_date": 1753315200,
+    "hypes": 3,
+    "status": null,
+    "follows": null,
+    "themes": [
+      39
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      6,
+      167
+    ],
+    "genres": [
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Tactical",
+      "Indie"
+    ],
+    "genre_ids": [
+      15,
+      16,
+      24,
+      32
+    ],
+    "developers": [
+      "Alliance Arts",
+      "OneorEight",
+      "WSS playground"
+    ],
+    "developer_ids": [
+      48816,
+      10848,
+      34665
+    ],
+    "publishers": [
+      "Alliance Arts"
+    ],
+    "publisher_ids": [
+      48816
+    ],
+    "languages": [
+      "Japanese",
+      "Korean",
+      "French",
+      "German",
+      "English",
+      "Chinese (Traditional)",
+      "Chinese (Simplified)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 7,
+        "d": 24,
+        "date": 1753315200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 2,
+        "date": 1796169600,
+        "status": 6,
+        "platform_name": "PlayStation 5",
+        "platform_id": 167
+      }
+    ]
+  },
+  {
+    "id": 293035,
+    "name": "Luma Island",
+    "cover": {
+      "id": 416385,
+      "image_id": "co8xa9"
+    },
+    "rating": 65.4049356203549,
+    "first_release_date": 1732060800,
+    "hypes": 8,
+    "status": null,
+    "follows": null,
+    "themes": [
+      17,
+      38
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      169,
+      6,
+      167
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      12,
+      31,
+      32
+    ],
+    "developers": [
+      "Feel Free Games"
+    ],
+    "developer_ids": [
+      58915
+    ],
+    "publishers": [
+      "Feel Free Games"
+    ],
+    "publisher_ids": [
+      58915
+    ],
+    "languages": [
+      "Spanish (Spain)",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
+      "German",
+      "Portuguese (Brazil)",
+      "Italian",
+      "English",
+      "Thai",
+      "Polish",
+      "Turkish",
+      "Dutch",
+      "Chinese (Simplified)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2024,
+        "m": 11,
+        "d": 20,
+        "date": 1732060800,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 2,
+        "date": 1796169600,
+        "status": 6,
+        "platform_name": "PlayStation 5",
+        "platform_id": 167
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 2,
+        "date": 1796169600,
+        "status": 6,
+        "platform_name": "Xbox Series X|S",
+        "platform_id": 169
       }
     ]
   }
