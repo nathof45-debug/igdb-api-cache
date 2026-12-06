@@ -51,17 +51,17 @@
       53805
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Italian",
       "French",
-      "English",
-      "Korean",
-      "Chinese (Traditional)",
-      "German",
-      "Portuguese (Brazil)",
+      "Italian",
       "Spanish (Spain)",
       "Japanese",
-      "Russian"
+      "Chinese (Simplified)",
+      "English",
+      "Russian",
+      "German",
+      "Portuguese (Brazil)",
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -134,15 +134,15 @@
       858
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Italian",
       "French",
-      "English",
-      "Korean",
-      "Chinese (Traditional)",
-      "German",
+      "Italian",
       "Spanish (Spain)",
-      "Japanese"
+      "Japanese",
+      "Chinese (Simplified)",
+      "English",
+      "German",
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -276,19 +276,19 @@
       14035
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Portuguese (Portugal)",
-      "Italian",
-      "French",
-      "English",
-      "Chinese (Traditional)",
-      "Korean",
-      "German",
-      "Polish",
       "Arabic",
-      "Spanish (Spain)",
+      "French",
+      "Portuguese (Portugal)",
+      "Chinese (Simplified)",
       "Japanese",
-      "Russian"
+      "Spanish (Spain)",
+      "English",
+      "Russian",
+      "Polish",
+      "Italian",
+      "German",
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -405,14 +405,14 @@
       70858
     ],
     "languages": [
-      "Chinese (Simplified)",
       "Italian",
-      "English",
-      "German",
-      "Portuguese (Brazil)",
       "Spanish (Spain)",
       "Japanese",
-      "Russian"
+      "Chinese (Simplified)",
+      "English",
+      "Russian",
+      "German",
+      "Portuguese (Brazil)"
     ],
     "release_dates": [
       {
@@ -494,21 +494,21 @@
       53692
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Italian",
-      "Spanish (Mexico)",
       "French",
+      "Spanish (Spain)",
+      "Italian",
       "Japanese",
-      "Ukrainian",
+      "Chinese (Simplified)",
       "English",
-      "Chinese (Traditional)",
+      "Russian",
+      "Polish",
+      "Turkish",
       "German",
       "Portuguese (Brazil)",
-      "Polish",
-      "Spanish (Spain)",
-      "Korean",
-      "Russian",
-      "Turkish"
+      "Ukrainian",
+      "Spanish (Mexico)",
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -601,17 +601,17 @@
       104
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Italian",
       "French",
+      "Italian",
+      "Spanish (Spain)",
+      "Chinese (Simplified)",
+      "Japanese",
       "English",
-      "Chinese (Traditional)",
-      "Korean",
+      "Russian",
       "German",
       "Portuguese (Brazil)",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian"
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -735,15 +735,15 @@
       837
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Italian",
       "French",
-      "English",
-      "Chinese (Traditional)",
-      "Korean",
-      "German",
+      "Italian",
       "Spanish (Spain)",
-      "Japanese"
+      "Japanese",
+      "Chinese (Simplified)",
+      "English",
+      "German",
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -909,14 +909,14 @@
       80640
     ],
     "languages": [
-      "Italian",
-      "Spanish (Mexico)",
       "French",
+      "Italian",
+      "Spanish (Spain)",
       "English",
+      "Polish",
       "German",
       "Portuguese (Brazil)",
-      "Polish",
-      "Spanish (Spain)"
+      "Spanish (Mexico)"
     ],
     "release_dates": [
       {
@@ -1015,15 +1015,15 @@
       13020
     ],
     "languages": [
-      "Thai",
       "French",
-      "English",
-      "Korean",
-      "German",
-      "Portuguese (Brazil)",
+      "Thai",
       "Spanish (Spain)",
       "Japanese",
-      "Russian"
+      "English",
+      "Russian",
+      "German",
+      "Portuguese (Brazil)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -1153,10 +1153,10 @@
     ],
     "languages": [
       "Chinese (Simplified)",
+      "Japanese",
       "English",
-      "Korean",
       "Chinese (Traditional)",
-      "Japanese"
+      "Korean"
     ],
     "release_dates": [
       {
@@ -1228,18 +1228,18 @@
       27828
     ],
     "languages": [
+      "French",
+      "Spanish (Spain)",
       "Portuguese (Portugal)",
+      "Japanese",
       "Chinese (Simplified)",
       "Italian",
-      "French",
       "English",
-      "Chinese (Traditional)",
+      "Russian",
+      "Polish",
       "German",
       "Portuguese (Brazil)",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian"
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -1249,6 +1249,108 @@
         "d": 15,
         "date": 1797292800,
         "status": null,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      }
+    ]
+  },
+  {
+    "id": 347841,
+    "name": "There Are No Ghosts at the Grand",
+    "cover": {
+      "id": 463861,
+      "image_id": "co9xx1"
+    },
+    "rating": null,
+    "first_release_date": 1797379200,
+    "hypes": 45,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      19,
+      27,
+      43
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      169,
+      6
+    ],
+    "genres": [
+      "Music",
+      "Puzzle",
+      "Role-playing (RPG)",
+      "Simulator",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      7,
+      9,
+      12,
+      13,
+      31,
+      32
+    ],
+    "developers": [
+      "Friday Sundae"
+    ],
+    "developer_ids": [
+      64400
+    ],
+    "publishers": [
+      "Friday Sundae"
+    ],
+    "publisher_ids": [
+      64400
+    ],
+    "languages": [
+      "French",
+      "Italian",
+      "Spanish (Spain)",
+      "Arabic",
+      "Japanese",
+      "Chinese (Simplified)",
+      "English",
+      "Russian",
+      "Polish",
+      "German",
+      "Portuguese (Brazil)",
+      "English (UK)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 16,
+        "date": 1797379200,
+        "status": 3,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 7,
+        "y": null,
+        "m": null,
+        "d": null,
+        "date": null,
+        "status": 6,
+        "platform_name": "Xbox Series X|S",
+        "platform_id": 169
+      },
+      {
+        "category": 7,
+        "y": null,
+        "m": null,
+        "d": null,
+        "date": null,
+        "status": 6,
         "platform_name": "PC (Microsoft Windows)",
         "platform_id": 6
       }
