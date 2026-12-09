@@ -48,15 +48,15 @@
       837
     ],
     "languages": [
-      "English",
-      "Italian",
-      "Japanese",
-      "Chinese (Simplified)",
       "Chinese (Traditional)",
-      "French",
+      "Korean",
+      "Chinese (Simplified)",
+      "Italian",
       "Spanish (Spain)",
-      "German",
-      "Korean"
+      "French",
+      "English",
+      "Japanese",
+      "German"
     ],
     "release_dates": [
       {
@@ -222,14 +222,14 @@
       80640
     ],
     "languages": [
-      "English",
       "Italian",
-      "Polish",
-      "Spanish (Mexico)",
-      "Portuguese (Brazil)",
-      "French",
       "Spanish (Spain)",
-      "German"
+      "Spanish (Mexico)",
+      "French",
+      "English",
+      "German",
+      "Portuguese (Brazil)",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -322,15 +322,15 @@
       858
     ],
     "languages": [
-      "English",
-      "Italian",
-      "Japanese",
-      "Chinese (Simplified)",
       "Chinese (Traditional)",
-      "French",
+      "Korean",
+      "Chinese (Simplified)",
+      "Italian",
       "Spanish (Spain)",
-      "German",
-      "Korean"
+      "French",
+      "English",
+      "Japanese",
+      "German"
     ],
     "release_dates": [
       {
@@ -459,15 +459,15 @@
       13020
     ],
     "languages": [
-      "English",
-      "Japanese",
-      "Portuguese (Brazil)",
-      "French",
-      "Spanish (Spain)",
-      "German",
+      "Thai",
       "Korean",
+      "Spanish (Spain)",
+      "French",
+      "English",
       "Russian",
-      "Thai"
+      "Japanese",
+      "German",
+      "Portuguese (Brazil)"
     ],
     "release_dates": [
       {
@@ -586,11 +586,11 @@
       79243
     ],
     "languages": [
+      "Korean",
+      "Chinese (Simplified)",
       "English",
       "Japanese",
-      "Chinese (Simplified)",
-      "Chinese (Traditional)",
-      "Korean"
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -662,18 +662,18 @@
       27828
     ],
     "languages": [
-      "English",
-      "Italian",
-      "Japanese",
-      "Chinese (Simplified)",
       "Chinese (Traditional)",
-      "Polish",
-      "Portuguese (Brazil)",
-      "French",
+      "Chinese (Simplified)",
+      "Italian",
       "Spanish (Spain)",
-      "German",
+      "French",
+      "Portuguese (Portugal)",
+      "English",
       "Russian",
-      "Portuguese (Portugal)"
+      "Japanese",
+      "German",
+      "Portuguese (Brazil)",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -744,18 +744,18 @@
       64400
     ],
     "languages": [
-      "English",
-      "English (UK)",
-      "Italian",
-      "Japanese",
-      "Chinese (Simplified)",
-      "Polish",
-      "Portuguese (Brazil)",
-      "French",
-      "Spanish (Spain)",
-      "German",
       "Arabic",
-      "Russian"
+      "Chinese (Simplified)",
+      "Italian",
+      "Spanish (Spain)",
+      "French",
+      "English",
+      "Russian",
+      "English (UK)",
+      "Japanese",
+      "German",
+      "Portuguese (Brazil)",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -787,6 +787,112 @@
         "status": 6,
         "platform_name": "PC (Microsoft Windows)",
         "platform_id": 6
+      }
+    ]
+  },
+  {
+    "id": 249013,
+    "name": "The Precinct",
+    "cover": {
+      "id": 447481,
+      "image_id": "co9la1"
+    },
+    "rating": 56.30498243295358,
+    "first_release_date": 1747094400,
+    "hypes": 37,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      33,
+      38
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      169,
+      508,
+      6,
+      167
+    ],
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "genre_ids": [
+      13,
+      32
+    ],
+    "developers": [
+      "Fallen Tree Games"
+    ],
+    "developer_ids": [
+      7875
+    ],
+    "publishers": [
+      "Kwalee"
+    ],
+    "publisher_ids": [
+      18643
+    ],
+    "languages": [
+      "Chinese (Traditional)",
+      "Korean",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "French",
+      "English",
+      "Russian",
+      "Japanese",
+      "German",
+      "Portuguese (Brazil)",
+      "Polish"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 5,
+        "d": 13,
+        "date": 1747094400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 5,
+        "d": 13,
+        "date": 1747094400,
+        "status": 6,
+        "platform_name": "PlayStation 5",
+        "platform_id": 167
+      },
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 5,
+        "d": 13,
+        "date": 1747094400,
+        "status": 6,
+        "platform_name": "Xbox Series X|S",
+        "platform_id": 169
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 17,
+        "date": 1797465600,
+        "status": 6,
+        "platform_name": "Nintendo Switch 2",
+        "platform_id": 508
       }
     ]
   }
