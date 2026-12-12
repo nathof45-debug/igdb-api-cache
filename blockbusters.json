@@ -17,7 +17,7 @@
       38,
       43
     ],
-    "pop_score": 0.00015337014927,
+    "pop_score": 0.000156619060116,
     "platforms": [
       "PC (Microsoft Windows)",
       "PlayStation 5"
@@ -43,11 +43,11 @@
       79243
     ],
     "languages": [
-      "Japanese",
       "English",
-      "Chinese (Traditional)",
       "Chinese (Simplified)",
-      "Korean"
+      "Korean",
+      "Japanese",
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -87,7 +87,7 @@
     "themes": [
       1
     ],
-    "pop_score": 9.6921413775e-05,
+    "pop_score": 9.6299557234e-05,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -148,7 +148,7 @@
       1,
       23
     ],
-    "pop_score": 7.5620004154e-05,
+    "pop_score": 7.513481938e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -180,24 +180,24 @@
       53877
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "Czech",
-      "Thai",
-      "German",
-      "Portuguese (Brazil)",
-      "Russian",
       "English",
-      "Italian",
-      "Turkish",
-      "Polish",
-      "Hungarian",
-      "Chinese (Traditional)",
+      "German",
       "French",
-      "Chinese (Simplified)",
+      "Portuguese (Brazil)",
       "Korean",
+      "Polish",
+      "Chinese (Simplified)",
+      "Hungarian",
+      "Italian",
+      "Spanish (Spain)",
+      "Czech",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Turkish",
+      "Ukrainian",
+      "Russian",
       "Arabic",
-      "Ukrainian"
+      "Thai"
     ],
     "release_dates": [
       {
@@ -247,7 +247,7 @@
     "themes": [
       1
     ],
-    "pop_score": 7.9880286078e-05,
+    "pop_score": 8.0426003844e-05,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -275,12 +275,12 @@
       75229
     ],
     "languages": [
-      "Japanese",
       "English",
-      "Turkish",
       "Chinese (Simplified)",
-      "Arabic",
-      "Ukrainian"
+      "Japanese",
+      "Ukrainian",
+      "Turkish",
+      "Arabic"
     ],
     "release_dates": [
       {
@@ -310,7 +310,7 @@
     "themes": [
       1
     ],
-    "pop_score": 7.7750145116e-05,
+    "pop_score": 7.7251293165e-05,
     "platforms": [
       "Linux",
       "PC (Microsoft Windows)"
@@ -342,31 +342,31 @@
       50533
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Portuguese (Brazil)",
-      "Vietnamese",
+      "German",
+      "Polish",
       "Hungarian",
+      "Italian",
       "Chinese (Traditional)",
-      "Korean",
-      "Russian",
-      "Finnish",
       "Portuguese (Portugal)",
-      "Danish",
-      "Japanese",
-      "Czech",
+      "Russian",
       "Thai",
       "English",
-      "Arabic",
-      "Dutch",
-      "Swedish",
-      "German",
-      "French",
-      "Italian",
-      "Turkish",
-      "Polish",
-      "Norwegian",
+      "Finnish",
+      "Korean",
       "Chinese (Simplified)",
-      "Ukrainian"
+      "Danish",
+      "Japanese",
+      "Turkish",
+      "Dutch",
+      "Arabic",
+      "French",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Norwegian",
+      "Czech",
+      "Ukrainian",
+      "Vietnamese",
+      "Swedish"
     ],
     "release_dates": [
       {
@@ -410,7 +410,7 @@
       38,
       40
     ],
-    "pop_score": 0.000173606488409,
+    "pop_score": 0.000174609087292,
     "platforms": [
       "PC (Microsoft Windows)",
       "PlayStation 5"
@@ -440,21 +440,21 @@
       5501
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "Thai",
-      "Arabic",
-      "German",
-      "Russian",
       "English",
-      "Vietnamese",
-      "Polish",
-      "Chinese (Traditional)",
-      "Korean",
+      "German",
       "French",
       "Chinese (Simplified)",
+      "Polish",
+      "Korean",
       "Italian",
-      "Portuguese (Portugal)"
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Vietnamese",
+      "Portuguese (Portugal)",
+      "Russian",
+      "Arabic",
+      "Thai"
     ],
     "release_dates": [
       {
@@ -496,7 +496,7 @@
       22,
       38
     ],
-    "pop_score": 0.000182127052258,
+    "pop_score": 0.000182016745541,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -532,17 +532,17 @@
       112
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Polish",
-      "Korean",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Polish",
       "Chinese (Simplified)",
       "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
       "Russian"
     ],
     "release_dates": [
@@ -593,7 +593,7 @@
     "themes": [
       17
     ],
-    "pop_score": 0.000179996911296,
+    "pop_score": 0.000179900271755,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -633,15 +633,15 @@
       1418
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
       "Korean",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
       "Russian"
     ],
     "release_dates": [
@@ -708,6 +708,63 @@
     ]
   },
   {
+    "id": 404058,
+    "name": "Until Dawn 2",
+    "cover": {
+      "id": 600747,
+      "image_id": "cocvjf"
+    },
+    "rating": null,
+    "first_release_date": 1801094400,
+    "hypes": 72,
+    "status": null,
+    "follows": null,
+    "themes": [
+      19,
+      21,
+      31,
+      43
+    ],
+    "pop_score": 7.513481938e-05,
+    "platforms": [
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      167
+    ],
+    "genres": [
+      "Adventure"
+    ],
+    "genre_ids": [
+      31
+    ],
+    "developers": [
+      "Firesprite Ltd"
+    ],
+    "developer_ids": [
+      12961
+    ],
+    "publishers": [
+      "Sony Interactive Entertainment"
+    ],
+    "publisher_ids": [
+      10100
+    ],
+    "languages": [],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 28,
+        "date": 1801094400,
+        "status": 6,
+        "platform_name": "PlayStation 5",
+        "platform_id": 167
+      }
+    ]
+  },
+  {
     "id": 347841,
     "name": "There Are No Ghosts at the Grand",
     "cover": {
@@ -725,7 +782,7 @@
       27,
       43
     ],
-    "pop_score": 8.7335779445e-05,
+    "pop_score": 8.7833662092e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)"
@@ -763,17 +820,17 @@
       64400
     ],
     "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Polish",
       "English (UK)",
+      "Italian",
       "Spanish (Spain)",
       "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "Russian",
-      "English",
-      "Polish",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
       "Arabic"
     ],
     "release_dates": [
@@ -818,7 +875,7 @@
     },
     "rating": null,
     "first_release_date": 1801699200,
-    "hypes": 122,
+    "hypes": 126,
     "status": null,
     "follows": null,
     "themes": [
@@ -826,7 +883,7 @@
       19,
       21
     ],
-    "pop_score": 0.00021514423717,
+    "pop_score": 0.000219055036784,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -858,19 +915,19 @@
       423
     ],
     "languages": [
+      "English",
+      "German",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Polish",
+      "Korean",
+      "Italian",
       "Spanish (Spain)",
       "Czech",
       "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "English",
+      "Ukrainian",
       "Turkish",
-      "Polish",
-      "Korean",
-      "Chinese (Traditional)",
-      "Chinese (Simplified)",
-      "Italian",
-      "Ukrainian"
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -920,7 +977,7 @@
     "themes": [
       1
     ],
-    "pop_score": 0.000298219734691,
+    "pop_score": 0.000301597514413,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -958,16 +1015,16 @@
       31045
     ],
     "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Chinese (Simplified)",
+      "Italian",
       "Spanish (Spain)",
       "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "English",
-      "Korean",
-      "Chinese (Traditional)",
-      "French",
-      "Chinese (Simplified)",
-      "Italian"
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -1029,7 +1086,7 @@
       17,
       38
     ],
-    "pop_score": 0.00067631975546,
+    "pop_score": 0.000673038663743,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -1061,16 +1118,16 @@
       17966
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Polish",
+      "German",
       "French",
-      "Spanish (Mexico)",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
-      "Italian"
+      "Polish",
+      "Spanish (Mexico)",
+      "Italian",
+      "Spanish (Spain)",
+      "Japanese"
     ],
     "release_dates": [
       {
@@ -1152,7 +1209,7 @@
       31,
       43
     ],
-    "pop_score": 0.000149109867345,
+    "pop_score": 0.000148153164975,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -1188,20 +1245,20 @@
       112
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "Thai",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Turkish",
-      "Polish",
-      "Korean",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Polish",
       "Chinese (Simplified)",
       "Italian",
-      "Russian"
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Turkish",
+      "Russian",
+      "Thai"
     ],
     "release_dates": [
       {
@@ -1261,7 +1318,7 @@
     "themes": [
       1
     ],
-    "pop_score": 0.000145914655902,
+    "pop_score": 0.000144978454297,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -1291,10 +1348,10 @@
       36610
     ],
     "languages": [
-      "German",
-      "Portuguese (Brazil)",
       "English",
+      "German",
       "French",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
       "Italian",
       "Russian"
@@ -1358,7 +1415,7 @@
       43,
       44
     ],
-    "pop_score": 0.000103311836661,
+    "pop_score": 0.000103707215482,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -1394,15 +1451,15 @@
       55046
     ],
     "languages": [
-      "Spanish (Spain)",
-      "German",
-      "Russian",
       "English",
-      "Chinese (Traditional)",
+      "German",
       "French",
       "Chinese (Simplified)",
       "Italian",
-      "Portuguese (Portugal)"
+      "Spanish (Spain)",
+      "Chinese (Traditional)",
+      "Portuguese (Portugal)",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -1460,7 +1517,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 8.0945356559e-05,
+    "pop_score": 8.0426003844e-05,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -1486,15 +1543,15 @@
       38177
     ],
     "languages": [
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Polish",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
+      "Polish",
       "Italian",
+      "Spanish (Spain)",
+      "Chinese (Traditional)",
       "Russian"
     ],
     "release_dates": [
@@ -1523,7 +1580,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 8.6270708964e-05,
+    "pop_score": 8.5717188307e-05,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -1601,6 +1658,109 @@
     ]
   },
   {
+    "id": 405090,
+    "name": "Spyro: A Realm Beyond",
+    "cover": {
+      "id": 649776,
+      "image_id": "codxdc"
+    },
+    "rating": null,
+    "first_release_date": 1806624000,
+    "hypes": 51,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1
+    ],
+    "pop_score": 7.7251293165e-05,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      169,
+      508,
+      6,
+      167
+    ],
+    "genres": [
+      "Platform",
+      "Adventure"
+    ],
+    "genre_ids": [
+      8,
+      31
+    ],
+    "developers": [
+      "Toys for Bob"
+    ],
+    "developer_ids": [
+      741
+    ],
+    "publishers": [
+      "Activision"
+    ],
+    "publisher_ids": [
+      66
+    ],
+    "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Polish",
+      "Spanish (Mexico)",
+      "Italian",
+      "Spanish (Spain)",
+      "Arabic"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 4,
+        "d": 2,
+        "date": 1806624000,
+        "status": 6,
+        "platform_name": "Nintendo Switch 2",
+        "platform_id": 508
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 4,
+        "d": 2,
+        "date": 1806624000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 4,
+        "d": 2,
+        "date": 1806624000,
+        "status": 6,
+        "platform_name": "PlayStation 5",
+        "platform_id": 167
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 4,
+        "d": 2,
+        "date": 1806624000,
+        "status": 6,
+        "platform_name": "Xbox Series X|S",
+        "platform_id": 169
+      }
+    ]
+  },
+  {
     "id": 279621,
     "name": "Exodus",
     "cover": {
@@ -1616,7 +1776,7 @@
       1,
       18
     ],
-    "pop_score": 0.000268397761222,
+    "pop_score": 0.000271966881418,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -1648,15 +1808,15 @@
       1023
     ],
     "languages": [
-      "Japanese",
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Korean",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
       "Chinese (Simplified)",
       "Italian",
+      "Spanish (Spain)",
+      "Japanese",
       "Russian"
     ],
     "release_dates": [
@@ -1709,7 +1869,7 @@
       17,
       38
     ],
-    "pop_score": 0.000137394092054,
+    "pop_score": 0.000138629032941,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -1743,16 +1903,16 @@
       26
     ],
     "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Korean",
+      "Italian",
       "Spanish (Spain)",
       "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "English",
-      "Chinese (Traditional)",
-      "Korean",
-      "French",
-      "Chinese (Simplified)",
-      "Italian"
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -1853,7 +2013,7 @@
       1,
       43
     ],
-    "pop_score": 9.3726202331e-05,
+    "pop_score": 9.4183083448e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -1889,17 +2049,17 @@
       28837
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
+      "English",
       "German",
       "Portuguese (Brazil)",
-      "Russian",
-      "English",
       "Korean",
-      "Spanish (Mexico)",
       "Chinese (Simplified)",
+      "Spanish (Mexico)",
       "Italian",
-      "Portuguese (Portugal)"
+      "Spanish (Spain)",
+      "Japanese",
+      "Portuguese (Portugal)",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -1960,7 +2120,7 @@
       1,
       17
     ],
-    "pop_score": 0.000104376907142,
+    "pop_score": 0.000107940163053,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -1994,19 +2154,19 @@
       1212
     ],
     "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Korean",
+      "Polish",
+      "Italian",
       "Spanish (Spain)",
       "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "English",
-      "Polish",
-      "Korean",
       "Chinese (Traditional)",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
-      "Russian",
-      "Ukrainian"
+      "Ukrainian",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -2066,7 +2226,7 @@
     "themes": [
       19
     ],
-    "pop_score": 7.7750145116e-05,
+    "pop_score": 7.8309530058e-05,
     "platforms": [
       "Xbox Series X|S",
       "PlayStation 4",
@@ -2104,17 +2264,17 @@
       54889
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Polish",
-      "Korean",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Polish",
       "Chinese (Simplified)",
       "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
       "Russian"
     ],
     "release_dates": [
@@ -2196,7 +2356,7 @@
       1,
       17
     ],
-    "pop_score": 0.000126743387244,
+    "pop_score": 0.000136512559155,
     "platforms": [
       "PlayStation 5"
     ],
@@ -2255,7 +2415,7 @@
       1,
       18
     ],
-    "pop_score": 0.000211949025727,
+    "pop_score": 0.000210589141643,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -2289,12 +2449,12 @@
       13310
     ],
     "languages": [
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
+      "German",
       "French",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "Russian"
     ],
     "release_dates": [
@@ -2376,7 +2536,7 @@
       1,
       18
     ],
-    "pop_score": 0.000111832400509,
+    "pop_score": 0.000111114873731,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -2408,16 +2568,16 @@
       873
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Italian",
+      "German",
       "French",
-      "Spanish (Mexico)",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
-      "Korean"
+      "Korean",
+      "Spanish (Mexico)",
+      "Italian",
+      "Spanish (Spain)",
+      "Japanese"
     ],
     "release_dates": [
       {
@@ -2447,7 +2607,7 @@
     "themes": [
       1
     ],
-    "pop_score": 9.5856343294e-05,
+    "pop_score": 9.5241320341e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -2483,14 +2643,14 @@
       61765
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
+      "English",
       "German",
       "Portuguese (Brazil)",
-      "English",
-      "Chinese (Traditional)",
-      "Chinese (Simplified)",
       "Korean",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
       "Russian"
     ],
     "release_dates": [
@@ -2542,7 +2702,7 @@
       1,
       18
     ],
-    "pop_score": 0.00010224676618,
+    "pop_score": 0.000105823689268,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -2576,15 +2736,15 @@
       946
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Korean",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
       "Chinese (Simplified)",
       "Italian",
+      "Spanish (Spain)",
+      "Japanese",
       "Russian"
     ],
     "release_dates": [
@@ -2655,7 +2815,7 @@
     "themes": [
       1
     ],
-    "pop_score": 0.000131003669168,
+    "pop_score": 0.000131221374692,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -2691,19 +2851,19 @@
       13469
     ],
     "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Korean",
+      "Italian",
       "Spanish (Spain)",
       "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "English",
-      "Turkish",
       "Chinese (Traditional)",
-      "Korean",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
-      "Russian",
-      "Portuguese (Portugal)"
+      "Turkish",
+      "Portuguese (Portugal)",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -2765,7 +2925,7 @@
       19,
       21
     ],
-    "pop_score": 0.000106507048104,
+    "pop_score": 0.000104765452375,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -2799,20 +2959,20 @@
       16437
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "Russian",
       "English",
-      "Turkish",
-      "Polish",
+      "German",
       "French",
       "Finnish",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
+      "Polish",
       "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Ukrainian",
+      "Turkish",
       "Portuguese (Portugal)",
-      "Ukrainian"
+      "Russian"
     ],
     "release_dates": [
       {
@@ -2882,7 +3042,7 @@
     "themes": [
       1
     ],
-    "pop_score": 8.4140568002e-05,
+    "pop_score": 8.4658951414e-05,
     "platforms": [
       "PC (Microsoft Windows)",
       "Mac"
@@ -2920,19 +3080,19 @@
       37893
     ],
     "languages": [
-      "Japanese",
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Polish",
-      "Chinese (Traditional)",
-      "Korean",
+      "German",
       "French",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
+      "Korean",
+      "Polish",
       "Italian",
-      "Russian",
-      "Ukrainian"
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Ukrainian",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -2973,7 +3133,7 @@
       17,
       18
     ],
-    "pop_score": 8.8400849926e-05,
+    "pop_score": 8.8891898985e-05,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -3009,16 +3169,16 @@
       78970
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Italian",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
       "Korean",
+      "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
       "Russian"
     ],
     "release_dates": [
@@ -3079,7 +3239,7 @@
     "themes": [
       1
     ],
-    "pop_score": 9.1596061369e-05,
+    "pop_score": 9.2066609663e-05,
     "platforms": [
       "PC (Microsoft Windows)",
       "PlayStation 5"
@@ -3111,10 +3271,10 @@
       28276
     ],
     "languages": [
-      "Chinese (Traditional)",
+      "Chinese (Simplified)",
       "Japanese",
-      "English",
-      "Chinese (Simplified)"
+      "Chinese (Traditional)",
+      "English"
     ],
     "release_dates": [
       {
@@ -3157,7 +3317,7 @@
       31,
       43
     ],
-    "pop_score": 0.000289699170843,
+    "pop_score": 0.000288898671701,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -3277,7 +3437,7 @@
       19,
       21
     ],
-    "pop_score": 0.000263072408817,
+    "pop_score": 0.000262442749384,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -3309,16 +3469,16 @@
       31188
     ],
     "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Korean",
+      "Italian",
       "Spanish (Spain)",
       "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "English",
       "Chinese (Traditional)",
-      "Korean",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
       "Russian"
     ],
     "release_dates": [
@@ -3370,7 +3530,7 @@
       1,
       18
     ],
-    "pop_score": 0.000226860012461,
+    "pop_score": 0.000233870353282,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -3452,7 +3612,7 @@
     "themes": [
       1
     ],
-    "pop_score": 0.000232185364867,
+    "pop_score": 0.000231753879496,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)"
@@ -3480,13 +3640,13 @@
       17966
     ],
     "languages": [
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Polish",
+      "German",
       "French",
-      "Italian"
+      "Portuguese (Brazil)",
+      "Polish",
+      "Italian",
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
@@ -3528,7 +3688,7 @@
       19,
       21
     ],
-    "pop_score": 0.000226860012461,
+    "pop_score": 0.000230695642604,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -3564,18 +3724,18 @@
       37
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "Russian",
       "English",
-      "Polish",
-      "Korean",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Polish",
       "Chinese (Simplified)",
       "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Russian",
       "Arabic"
     ],
     "release_dates": [
@@ -3637,7 +3797,7 @@
       1,
       18
     ],
-    "pop_score": 0.000148044796864,
+    "pop_score": 0.000147094928082,
     "platforms": [
       "PlayStation 5"
     ],
@@ -3694,7 +3854,7 @@
       1,
       18
     ],
-    "pop_score": 0.000181061981777,
+    "pop_score": 0.000180958508648,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -3728,13 +3888,13 @@
       41542
     ],
     "languages": [
-      "Spanish (Spain)",
+      "English",
       "German",
       "Portuguese (Brazil)",
-      "English",
       "Korean",
       "Chinese (Simplified)",
       "Italian",
+      "Spanish (Spain)",
       "Russian"
     ],
     "release_dates": [
@@ -3789,7 +3949,7 @@
       20,
       43
     ],
-    "pop_score": 0.000157630431194,
+    "pop_score": 0.000158735533902,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -3823,15 +3983,15 @@
       37893
     ],
     "languages": [
-      "Japanese",
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Chinese (Traditional)",
+      "German",
       "French",
-      "Chinese (Simplified)",
+      "Portuguese (Brazil)",
       "Korean",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
       "Russian"
     ],
     "release_dates": [
@@ -3883,7 +4043,7 @@
       1,
       21
     ],
-    "pop_score": 0.000127808457725,
+    "pop_score": 0.000126988427121,
     "platforms": [
       "PC (Microsoft Windows)",
       "PlayStation 5"
@@ -3917,18 +4077,18 @@
       58369
     ],
     "languages": [
-      "Japanese",
-      "Spanish (Spain)",
-      "Thai",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Chinese (Traditional)",
-      "Korean",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
       "Chinese (Simplified)",
       "Italian",
-      "Russian"
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Russian",
+      "Thai"
     ],
     "release_dates": [
       {
@@ -4026,7 +4186,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 0.00011289747099,
+    "pop_score": 0.000113231347517,
     "platforms": [
       "Linux",
       "PC (Microsoft Windows)",
@@ -4064,8 +4224,8 @@
       62954
     ],
     "languages": [
-      "Japanese",
       "English",
+      "Japanese",
       "Portuguese (Brazil)",
       "Chinese (Simplified)"
     ],
@@ -4129,7 +4289,7 @@
       19,
       21
     ],
-    "pop_score": 9.9051554737e-05,
+    "pop_score": 9.9474267912e-05,
     "platforms": [
       "PC (Microsoft Windows)",
       "PlayStation 5"
@@ -4161,18 +4321,18 @@
       11662
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Turkish",
-      "Polish",
-      "Chinese (Traditional)",
-      "Korean",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Polish",
       "Chinese (Simplified)",
       "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Turkish",
       "Russian"
     ],
     "release_dates": [
@@ -4214,7 +4374,7 @@
       1,
       17
     ],
-    "pop_score": 0.000104376907142,
+    "pop_score": 0.000108998399946,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -4252,17 +4412,17 @@
       13016
     ],
     "languages": [
-      "Japanese",
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Chinese (Traditional)",
-      "Korean",
+      "German",
       "French",
-      "Spanish (Mexico)",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
-      "Italian"
+      "Korean",
+      "Spanish (Mexico)",
+      "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -4322,7 +4482,7 @@
     "themes": [
       1
     ],
-    "pop_score": 0.000105441977623,
+    "pop_score": 0.000104765452375,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -4403,7 +4563,7 @@
       33,
       38
     ],
-    "pop_score": 0.00010224676618,
+    "pop_score": 0.000101590741697,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -4439,20 +4599,20 @@
       112
     ],
     "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Korean",
+      "Polish",
+      "Italian",
       "Spanish (Spain)",
       "Japanese",
-      "Thai",
-      "German",
-      "Portuguese (Brazil)",
-      "Russian",
-      "English",
-      "Polish",
       "Chinese (Traditional)",
-      "Korean",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
-      "Arabic"
+      "Russian",
+      "Arabic",
+      "Thai"
     ],
     "release_dates": [
       {
@@ -4510,7 +4670,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 9.1596061369e-05,
+    "pop_score": 9.100837277e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -4544,14 +4704,14 @@
       5501
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
       "English",
-      "Chinese (Traditional)",
+      "German",
       "French",
       "Chinese (Simplified)",
-      "Korean"
+      "Korean",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -4603,7 +4763,7 @@
       22,
       33
     ],
-    "pop_score": 0.000100116625218,
+    "pop_score": 9.9474267912e-05,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -4633,22 +4793,22 @@
       77747
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "Czech",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Turkish",
-      "Italian",
-      "Polish",
-      "Chinese (Traditional)",
+      "German",
       "French",
-      "Spanish (Mexico)",
-      "Chinese (Simplified)",
+      "Portuguese (Brazil)",
       "Korean",
-      "Russian",
-      "Ukrainian"
+      "Polish",
+      "Chinese (Simplified)",
+      "Spanish (Mexico)",
+      "Italian",
+      "Spanish (Spain)",
+      "Czech",
+      "Japanese",
+      "Ukrainian",
+      "Turkish",
+      "Chinese (Traditional)",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -4680,7 +4840,7 @@
       17,
       38
     ],
-    "pop_score": 9.7986484256e-05,
+    "pop_score": 9.9474267912e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -4712,15 +4872,15 @@
       1023
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Korean",
+      "German",
       "French",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
-      "Italian"
+      "Korean",
+      "Italian",
+      "Spanish (Spain)",
+      "Japanese"
     ],
     "release_dates": [
       {
@@ -4771,7 +4931,7 @@
       1,
       17
     ],
-    "pop_score": 0.000106507048104,
+    "pop_score": 0.000105823689268,
     "platforms": [
       "PC (Microsoft Windows)",
       "PlayStation 5"
@@ -4801,20 +4961,20 @@
       10100
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
-      "Russian",
       "English",
-      "Polish",
-      "Korean",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Polish",
       "Chinese (Simplified)",
       "Italian",
-      "Arabic",
-      "Portuguese (Portugal)"
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Portuguese (Portugal)",
+      "Russian",
+      "Arabic"
     ],
     "release_dates": [
       {
@@ -4855,7 +5015,7 @@
       1,
       19
     ],
-    "pop_score": 9.5856343294e-05,
+    "pop_score": 0.00010264897859,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -4889,18 +5049,18 @@
       77706
     ],
     "languages": [
-      "Japanese",
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Turkish",
-      "Korean",
-      "Chinese (Traditional)",
+      "German",
       "French",
-      "Spanish (Mexico)",
+      "Portuguese (Brazil)",
+      "Korean",
       "Chinese (Simplified)",
+      "Spanish (Mexico)",
       "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Turkish",
       "Russian"
     ],
     "release_dates": [
@@ -4956,7 +5116,7 @@
       43,
       44
     ],
-    "pop_score": 8.5205638483e-05,
+    "pop_score": 8.5717188307e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -4990,17 +5150,17 @@
       34920
     ],
     "languages": [
-      "Japanese",
-      "Spanish (Spain)",
+      "English",
       "German",
       "Portuguese (Brazil)",
-      "English",
-      "Chinese (Traditional)",
-      "Chinese (Simplified)",
       "Korean",
-      "Russian",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Ukrainian",
       "Portuguese (Portugal)",
-      "Ukrainian"
+      "Russian"
     ],
     "release_dates": [
       {
@@ -5048,7 +5208,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 8.3075497521e-05,
+    "pop_score": 8.2542477629e-05,
     "platforms": [
       "PC (Microsoft Windows)",
       "Mac"
@@ -5086,17 +5246,17 @@
       47935
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "German",
-      "Portuguese (Brazil)",
       "English",
-      "Korean",
-      "Chinese (Traditional)",
+      "German",
       "French",
+      "Portuguese (Brazil)",
+      "Korean",
       "Chinese (Simplified)",
       "Italian",
-      "Ukrainian"
+      "Spanish (Spain)",
+      "Japanese",
+      "Ukrainian",
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -5122,6 +5282,87 @@
     ]
   },
   {
+    "id": 289155,
+    "name": "Vindictus: Defying Fate",
+    "cover": {
+      "id": 623539,
+      "image_id": "codd4j"
+    },
+    "rating": null,
+    "first_release_date": 1830211200,
+    "hypes": 35,
+    "status": 2,
+    "follows": null,
+    "themes": [
+      1,
+      17
+    ],
+    "pop_score": 7.6193056273e-05,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      6,
+      167
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "genre_ids": [
+      12,
+      31
+    ],
+    "developers": [
+      "Nexon Korea"
+    ],
+    "developer_ids": [
+      17940
+    ],
+    "publishers": [
+      "Nexon"
+    ],
+    "publisher_ids": [
+      8431
+    ],
+    "languages": [
+      "English",
+      "German",
+      "French",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Chinese (Simplified)",
+      "Italian",
+      "Spanish (Spain)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Russian"
+    ],
+    "release_dates": [
+      {
+        "category": 2,
+        "y": 2027,
+        "m": 12,
+        "d": 31,
+        "date": 1830211200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 2,
+        "y": 2027,
+        "m": 12,
+        "d": 31,
+        "date": 1830211200,
+        "status": 6,
+        "platform_name": "PlayStation 5",
+        "platform_id": 167
+      }
+    ]
+  },
+  {
     "id": 367776,
     "name": "The Lift",
     "cover": {
@@ -5137,7 +5378,7 @@
       18,
       43
     ],
-    "pop_score": 8.7335779445e-05,
+    "pop_score": 8.8891898985e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -5169,14 +5410,14 @@
       5040
     ],
     "languages": [
-      "Japanese",
-      "Spanish (Spain)",
-      "German",
-      "Portuguese (Brazil)",
       "English",
+      "German",
       "French",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
       "Korean",
+      "Spanish (Spain)",
+      "Japanese",
       "Russian"
     ],
     "release_dates": [
@@ -5237,7 +5478,7 @@
     "themes": [
       1
     ],
-    "pop_score": 7.8815215597e-05,
+    "pop_score": 7.8309530058e-05,
     "platforms": [
       "PC (Microsoft Windows)",
       "PlayStation 5"
@@ -5267,12 +5508,12 @@
       7930
     ],
     "languages": [
-      "Spanish (Spain)",
-      "German",
       "English",
+      "German",
       "French",
+      "Korean",
       "Chinese (Simplified)",
-      "Korean"
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
@@ -5334,7 +5575,7 @@
       17,
       19
     ],
-    "pop_score": 7.6685074635e-05,
+    "pop_score": 7.6193056273e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -5364,30 +5605,30 @@
       17966
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Portuguese (Brazil)",
+      "German",
+      "Polish",
       "Hungarian",
+      "Italian",
       "Chinese (Traditional)",
-      "Korean",
-      "Russian",
-      "Finnish",
       "Portuguese (Portugal)",
+      "Russian",
+      "English",
+      "Finnish",
+      "Korean",
+      "Chinese (Simplified)",
       "Danish",
       "Japanese",
-      "Czech",
-      "English",
-      "Arabic",
-      "Dutch",
-      "Swedish",
-      "German",
-      "French",
-      "Italian",
       "Turkish",
-      "Polish",
+      "Dutch",
+      "Arabic",
+      "French",
       "Spanish (Mexico)",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
       "Norwegian",
-      "Chinese (Simplified)",
-      "Ukrainian"
+      "Czech",
+      "Ukrainian",
+      "Swedish"
     ],
     "release_dates": [
       {
@@ -5437,7 +5678,7 @@
     "themes": [
       33
     ],
-    "pop_score": 7.6685074635e-05,
+    "pop_score": 7.6193056273e-05,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -5471,15 +5712,15 @@
       517
     ],
     "languages": [
+      "English",
+      "German",
+      "French",
+      "Korean",
+      "Polish",
+      "Chinese (Simplified)",
       "Spanish (Spain)",
       "Japanese",
-      "German",
-      "English",
-      "Polish",
       "Chinese (Traditional)",
-      "French",
-      "Chinese (Simplified)",
-      "Korean",
       "Russian"
     ],
     "release_dates": [
@@ -5543,7 +5784,7 @@
       31,
       38
     ],
-    "pop_score": 0.000367449315958,
+    "pop_score": 0.000378848807579,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -5575,24 +5816,24 @@
       908
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Portuguese (Brazil)",
+      "German",
+      "Polish",
       "Hungarian",
+      "Italian",
       "Chinese (Traditional)",
-      "Korean",
       "Russian",
-      "Japanese",
-      "Czech",
       "Thai",
       "English",
-      "Arabic",
-      "German",
-      "French",
-      "Italian",
-      "Turkish",
-      "Polish",
-      "Spanish (Mexico)",
+      "Korean",
       "Chinese (Simplified)",
+      "Japanese",
+      "Turkish",
+      "Arabic",
+      "French",
+      "Spanish (Mexico)",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Czech",
       "Ukrainian"
     ],
     "release_dates": [
@@ -5643,7 +5884,7 @@
     "themes": [
       1
     ],
-    "pop_score": 0.000134198880611,
+    "pop_score": 0.000135454322263,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -5728,7 +5969,7 @@
       21,
       38
     ],
-    "pop_score": 9.1596061369e-05,
+    "pop_score": 9.100837277e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)"
@@ -5804,7 +6045,7 @@
       23,
       43
     ],
-    "pop_score": 9.1596061369e-05,
+    "pop_score": 9.100837277e-05,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -5840,8 +6081,8 @@
       16310
     ],
     "languages": [
-      "German",
-      "English"
+      "English",
+      "German"
     ],
     "release_dates": [
       {
@@ -5891,7 +6132,7 @@
     "themes": [
       1
     ],
-    "pop_score": 0.000129938598687,
+    "pop_score": 0.000129104900907,
     "platforms": [
       "Linux",
       "PC (Microsoft Windows)",
