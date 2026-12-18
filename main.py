@@ -310,7 +310,7 @@ query_upcoming = (
     f"where ((first_release_date > {today} & first_release_date <= {next_ten_days}) "
     f"| (release_dates.date > {today} & release_dates.date <= {next_ten_days})) "
     f"& release_dates.date_format = 0 "
-    f"& (status = null | status != (6, 7)) & hypes >= 7 "
+    f"& (status = null | status != (6, 7)) & hypes >= 3 "
     f"{NO_FANGAME_FILTER}; "
     f"limit 500;"
 )
