@@ -48,32 +48,32 @@
       57861
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "German",
-      "Spanish (Spain)",
-      "Russian",
-      "Vietnamese",
-      "Chinese (Traditional)",
-      "Japanese",
-      "Italian",
-      "Polish",
-      "Spanish (Mexico)",
       "English",
-      "Finnish",
+      "Italian",
+      "Russian",
       "Thai",
-      "Swedish",
-      "Dutch",
-      "Czech",
-      "Arabic",
+      "French",
+      "Chinese (Traditional)",
+      "Spanish (Mexico)",
       "Norwegian",
+      "Spanish (Spain)",
+      "Korean",
+      "Polish",
+      "Arabic",
+      "Portuguese (Portugal)",
+      "Danish",
+      "Finnish",
+      "Ukrainian",
+      "German",
+      "Japanese",
       "Turkish",
       "Portuguese (Brazil)",
-      "French",
-      "Danish",
       "Chinese (Simplified)",
-      "Korean",
+      "Dutch",
+      "Swedish",
+      "Vietnamese",
       "Hungarian",
-      "Ukrainian"
+      "Czech"
     ],
     "release_dates": [
       {
@@ -129,16 +129,16 @@
       60176
     ],
     "languages": [
-      "Japanese",
-      "Polish",
-      "German",
-      "Spanish (Spain)",
-      "Russian",
-      "Portuguese (Brazil)",
       "English",
+      "Japanese",
+      "Russian",
       "French",
+      "Korean",
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
       "Chinese (Simplified)",
-      "Korean"
+      "German",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -150,6 +150,100 @@
         "status": 6,
         "platform_name": "PC (Microsoft Windows)",
         "platform_id": 6
+      }
+    ]
+  },
+  {
+    "id": 399476,
+    "name": "Sandcastle",
+    "cover": {
+      "id": 558917,
+      "image_id": "cobz9h"
+    },
+    "rating": null,
+    "first_release_date": 1797292800,
+    "hypes": 8,
+    "status": null,
+    "follows": null,
+    "themes": [
+      33
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Linux",
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "platform_ids": [
+      3,
+      6,
+      14
+    ],
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "genre_ids": [
+      13,
+      32
+    ],
+    "developers": [
+      "Bubblebird Studio"
+    ],
+    "developer_ids": [
+      48364
+    ],
+    "publishers": [
+      "Future Friends Games"
+    ],
+    "publisher_ids": [
+      27828
+    ],
+    "languages": [
+      "English",
+      "Japanese",
+      "Portuguese (Portugal)",
+      "Russian",
+      "Italian",
+      "French",
+      "Chinese (Traditional)",
+      "Korean",
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Chinese (Simplified)",
+      "German",
+      "Polish"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 15,
+        "date": 1797292800,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 15,
+        "date": 1797292800,
+        "status": 6,
+        "platform_name": "Linux",
+        "platform_id": 3
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 15,
+        "date": 1797292800,
+        "status": 6,
+        "platform_name": "Mac",
+        "platform_id": 14
       }
     ]
   },
@@ -211,8 +305,8 @@
     ],
     "languages": [
       "English",
-      "German",
-      "French"
+      "French",
+      "German"
     ],
     "release_dates": [
       {
@@ -301,101 +395,14 @@
       79243
     ],
     "languages": [
+      "English",
       "Japanese",
       "Thai",
-      "German",
       "Russian",
       "French",
       "Chinese (Traditional)",
-      "English",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 14,
-        "date": 1797206400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 14,
-        "date": 1797206400,
-        "status": 6,
-        "platform_name": "PlayStation 5",
-        "platform_id": 167
-      }
-    ]
-  },
-  {
-    "id": 127152,
-    "name": "I Am Jesus Christ",
-    "cover": {
-      "id": 554375,
-      "image_id": "cobvrb"
-    },
-    "rating": 72.24168126094571,
-    "first_release_date": 1775088000,
-    "hypes": 5,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      38
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      169,
-      6,
-      167
-    ],
-    "genres": [
-      "Simulator",
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      13,
-      31,
-      32
-    ],
-    "developers": [
-      "Space Boat Studios"
-    ],
-    "developer_ids": [
-      9122
-    ],
-    "publishers": [
-      "PlayWay S.A."
-    ],
-    "publisher_ids": [
-      9005
-    ],
-    "languages": [
-      "Japanese",
-      "Italian",
-      "Polish",
       "German",
-      "Spanish (Spain)",
-      "Russian",
-      "Spanish (Mexico)",
-      "French",
-      "Turkish",
-      "English",
-      "Portuguese (Brazil)",
       "Chinese (Simplified)",
       "Korean"
     ],
@@ -404,31 +411,21 @@
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 11,
-        "date": 1796947200,
+        "d": 14,
+        "date": 1797206400,
         "status": 6,
-        "platform_name": "Xbox Series X|S",
-        "platform_id": 169
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
       },
       {
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 11,
-        "date": 1796947200,
+        "d": 14,
+        "date": 1797206400,
         "status": 6,
         "platform_name": "PlayStation 5",
         "platform_id": 167
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 4,
-        "d": 2,
-        "date": 1775088000,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
       }
     ]
   },
@@ -597,17 +594,17 @@
       18643
     ],
     "languages": [
-      "Japanese",
-      "Polish",
-      "German",
-      "Spanish (Spain)",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
       "English",
+      "Japanese",
+      "Russian",
       "French",
+      "Chinese (Traditional)",
+      "Korean",
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
       "Chinese (Simplified)",
-      "Portuguese (Brazil)"
+      "German",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -695,176 +692,48 @@
       85797
     ],
     "languages": [
-      "Japanese",
-      "Thai",
+      "English",
       "Portuguese (Portugal)",
-      "Polish",
-      "German",
-      "Spanish (Spain)",
+      "Japanese",
       "Russian",
+      "Thai",
       "French",
       "Vietnamese",
       "Chinese (Traditional)",
-      "English",
+      "Korean",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2024,
-        "m": 12,
-        "d": 13,
-        "date": 1734048000,
-        "status": 3,
-        "platform_name": "Linux",
-        "platform_id": 3
-      },
-      {
-        "category": 0,
-        "y": 2024,
-        "m": 12,
-        "d": 13,
-        "date": 1734048000,
-        "status": 3,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 15,
-        "date": 1797292800,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 15,
-        "date": 1797292800,
-        "status": 6,
-        "platform_name": "Linux",
-        "platform_id": 3
-      }
-    ]
-  },
-  {
-    "id": 125642,
-    "name": "Path of Exile 2",
-    "cover": {
-      "id": 650333,
-      "image_id": "codxst"
-    },
-    "rating": 91.79703674176992,
-    "first_release_date": 1733443200,
-    "hypes": 45,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      17
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Mac"
-    ],
-    "platform_ids": [
-      169,
-      6,
-      167,
-      14
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Hack and slash/Beat 'em up",
-      "Adventure"
-    ],
-    "genre_ids": [
-      12,
-      25,
-      31
-    ],
-    "developers": [
-      "Grinding Gear Games"
-    ],
-    "developer_ids": [
-      919
-    ],
-    "publishers": [
-      "Grinding Gear Games",
-      "Kakao Games"
-    ],
-    "publisher_ids": [
-      919,
-      13020
-    ],
-    "languages": [
-      "Japanese",
-      "Thai",
-      "German",
       "Spanish (Spain)",
-      "Russian",
-      "Turkish",
-      "Portuguese (Brazil)",
-      "English",
-      "French",
-      "Korean"
+      "Chinese (Simplified)",
+      "German",
+      "Polish"
     ],
     "release_dates": [
       {
         "category": 0,
         "y": 2024,
         "m": 12,
-        "d": 6,
-        "date": 1733443200,
+        "d": 13,
+        "date": 1734048000,
         "status": 3,
-        "platform_name": "Xbox Series X|S",
-        "platform_id": 169
+        "platform_name": "Linux",
+        "platform_id": 3
       },
       {
         "category": 0,
         "y": 2024,
         "m": 12,
-        "d": 6,
-        "date": 1733443200,
+        "d": 13,
+        "date": 1734048000,
         "status": 3,
         "platform_name": "PC (Microsoft Windows)",
         "platform_id": 6
       },
       {
         "category": 0,
-        "y": 2024,
-        "m": 12,
-        "d": 6,
-        "date": 1733443200,
-        "status": 3,
-        "platform_name": "PlayStation 5",
-        "platform_id": 167
-      },
-      {
-        "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 11,
-        "date": 1796947200,
-        "status": 6,
-        "platform_name": "Mac",
-        "platform_id": 14
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 11,
-        "date": 1796947200,
+        "d": 15,
+        "date": 1797292800,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)",
         "platform_id": 6
@@ -873,21 +742,11 @@
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 11,
-        "date": 1796947200,
+        "d": 15,
+        "date": 1797292800,
         "status": 6,
-        "platform_name": "PlayStation 5",
-        "platform_id": 167
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 11,
-        "date": 1796947200,
-        "status": 6,
-        "platform_name": "Xbox Series X|S",
-        "platform_id": 169
+        "platform_name": "Linux",
+        "platform_id": 3
       }
     ]
   },
@@ -944,18 +803,18 @@
       4133
     ],
     "languages": [
+      "English",
       "Japanese",
       "Italian",
-      "Polish",
-      "German",
       "Russian",
-      "Spanish (Spain)",
+      "Ukrainian",
       "French",
       "Turkish",
-      "English",
       "Portuguese (Brazil)",
+      "Spanish (Spain)",
       "Chinese (Simplified)",
-      "Ukrainian"
+      "German",
+      "Polish"
     ],
     "release_dates": [
       {
