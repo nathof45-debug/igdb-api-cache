@@ -43,7 +43,7 @@ seven_days_ago = today - (7 * 24 * 3600)
 two_months_ago = today - (60 * 24 * 3600)
 one_year_ago = int(time.time()) - (365 * 24 * 3600)
 next_week = today + 604800
-next_ten_days = today + (14 * 24 *3600)
+next_ten_days = today + (10 * 24 *3600)
 current_year = datetime.datetime.now().year
 
 VALID_PLAYABLE = {6, 34, 3}
