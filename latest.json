@@ -48,32 +48,32 @@
       57861
     ],
     "languages": [
-      "Arabic",
-      "Hungarian",
+      "Portuguese (Portugal)",
+      "Chinese (Simplified)",
       "German",
-      "Turkish",
-      "English",
-      "Norwegian",
-      "Danish",
+      "Hungarian",
       "Japanese",
+      "Portuguese (Brazil)",
+      "Arabic",
+      "Thai",
+      "Italian",
+      "English",
+      "Danish",
+      "Chinese (Traditional)",
+      "Norwegian",
+      "Russian",
+      "Czech",
       "Dutch",
+      "Spanish (Spain)",
+      "Korean",
+      "Swedish",
       "French",
       "Finnish",
-      "Italian",
-      "Korean",
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
-      "Portuguese (Portugal)",
-      "Russian",
       "Polish",
-      "Chinese (Simplified)",
-      "Czech",
-      "Portuguese (Brazil)",
-      "Swedish",
+      "Turkish",
       "Spanish (Mexico)",
-      "Vietnamese",
       "Ukrainian",
-      "Thai"
+      "Vietnamese"
     ],
     "release_dates": [
       {
@@ -129,16 +129,16 @@
       60176
     ],
     "languages": [
-      "Spanish (Spain)",
       "Chinese (Simplified)",
-      "Japanese",
-      "Portuguese (Brazil)",
       "German",
-      "Russian",
-      "French",
-      "English",
       "Polish",
-      "Korean"
+      "Japanese",
+      "Spanish (Spain)",
+      "Korean",
+      "Portuguese (Brazil)",
+      "English",
+      "French",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -200,19 +200,19 @@
       27828
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
       "Portuguese (Portugal)",
+      "Chinese (Simplified)",
       "German",
-      "Russian",
-      "French",
-      "English",
-      "Italian",
       "Polish",
-      "Korean"
+      "Japanese",
+      "Spanish (Spain)",
+      "Italian",
+      "Portuguese (Brazil)",
+      "Korean",
+      "English",
+      "Chinese (Traditional)",
+      "French",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -304,9 +304,9 @@
       35115
     ],
     "languages": [
-      "German",
+      "English",
       "French",
-      "English"
+      "German"
     ],
     "release_dates": [
       {
@@ -348,273 +348,6 @@
         "status": 6,
         "platform_name": "Xbox Series X|S",
         "platform_id": 169
-      }
-    ]
-  },
-  {
-    "id": 343335,
-    "name": "Silver Palace",
-    "cover": {
-      "id": 649834,
-      "image_id": "codxey"
-    },
-    "rating": null,
-    "first_release_date": 1797206400,
-    "hypes": 152,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      22,
-      38,
-      43
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      6,
-      167
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Adventure"
-    ],
-    "genre_ids": [
-      12,
-      31
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [
-      "Elementa"
-    ],
-    "publisher_ids": [
-      79243
-    ],
-    "languages": [
-      "Chinese (Simplified)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
-      "German",
-      "Russian",
-      "French",
-      "English",
-      "Korean",
-      "Thai"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 14,
-        "date": 1797206400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 14,
-        "date": 1797206400,
-        "status": 6,
-        "platform_name": "PlayStation 5",
-        "platform_id": 167
-      }
-    ]
-  },
-  {
-    "id": 283550,
-    "name": "Nowhere",
-    "cover": {
-      "id": 357282,
-      "image_id": "co7noi"
-    },
-    "rating": null,
-    "first_release_date": 1797206400,
-    "hypes": 3,
-    "status": null,
-    "follows": null,
-    "themes": [
-      19
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      31,
-      32
-    ],
-    "developers": [
-      "Midnight Forge"
-    ],
-    "developer_ids": [
-      52370
-    ],
-    "publishers": [
-      "Midnight Forge"
-    ],
-    "publisher_ids": [
-      52370
-    ],
-    "languages": [
-      "English (UK)",
-      "English"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 14,
-        "date": 1797206400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
-      }
-    ]
-  },
-  {
-    "id": 280572,
-    "name": "Aeterna Lucis",
-    "cover": {
-      "id": 643842,
-      "image_id": "codssi"
-    },
-    "rating": null,
-    "first_release_date": 1796256000,
-    "hypes": 4,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      17
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      169,
-      508,
-      6,
-      167
-    ],
-    "genres": [
-      "Platform",
-      "Role-playing (RPG)",
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      8,
-      12,
-      31,
-      32
-    ],
-    "developers": [
-      "Aeternum Game Studios"
-    ],
-    "developer_ids": [
-      32403
-    ],
-    "publishers": [
-      "Aeternum Game Studios"
-    ],
-    "publisher_ids": [
-      32403
-    ],
-    "languages": [
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
-      "Portuguese (Portugal)",
-      "German",
-      "Russian",
-      "French",
-      "English",
-      "Italian",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 14,
-        "date": 1797206400,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2",
-        "platform_id": 508
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 14,
-        "date": 1797206400,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2",
-        "platform_id": 508
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 3,
-        "date": 1796256000,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2",
-        "platform_id": 508
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 3,
-        "date": 1796256000,
-        "status": 6,
-        "platform_name": "PlayStation 5",
-        "platform_id": 167
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 3,
-        "date": 1796256000,
-        "status": 6,
-        "platform_name": "Xbox Series X|S",
-        "platform_id": 169
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 3,
-        "date": 1796256000,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
       }
     ]
   },
@@ -733,6 +466,137 @@
     ]
   },
   {
+    "id": 330638,
+    "name": "Cast n Chill",
+    "cover": {
+      "id": 457212,
+      "image_id": "co9ssc"
+    },
+    "rating": null,
+    "first_release_date": 1750032000,
+    "hypes": 5,
+    "status": null,
+    "follows": null,
+    "themes": [],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Mac",
+      "Nintendo Switch"
+    ],
+    "platform_ids": [
+      169,
+      508,
+      6,
+      167,
+      14,
+      130
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Simulator",
+      "Sport",
+      "Indie"
+    ],
+    "genre_ids": [
+      12,
+      13,
+      14,
+      32
+    ],
+    "developers": [
+      "Wombat Brawler"
+    ],
+    "developer_ids": [
+      49375
+    ],
+    "publishers": [
+      "Wombat Brawler"
+    ],
+    "publisher_ids": [
+      49375
+    ],
+    "languages": [
+      "Chinese (Simplified)",
+      "German",
+      "Japanese",
+      "Korean",
+      "Turkish",
+      "Portuguese (Brazil)",
+      "Italian",
+      "Spanish (Spain)",
+      "English",
+      "Chinese (Traditional)",
+      "French",
+      "Russian"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 12,
+        "d": 18,
+        "date": 1766016000,
+        "status": null,
+        "platform_name": "Nintendo Switch 2",
+        "platform_id": 508
+      },
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 12,
+        "d": 18,
+        "date": 1766016000,
+        "status": null,
+        "platform_name": "Nintendo Switch",
+        "platform_id": 130
+      },
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 6,
+        "d": 16,
+        "date": 1750032000,
+        "status": 6,
+        "platform_name": "Mac",
+        "platform_id": 14
+      },
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 6,
+        "d": 16,
+        "date": 1750032000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 21,
+        "date": 1797811200,
+        "status": 6,
+        "platform_name": "PlayStation 5",
+        "platform_id": 167
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 21,
+        "date": 1797811200,
+        "status": 6,
+        "platform_name": "Xbox Series X|S",
+        "platform_id": 169
+      }
+    ]
+  },
+  {
     "id": 249013,
     "name": "The Precinct",
     "cover": {
@@ -783,17 +647,17 @@
       18643
     ],
     "languages": [
-      "Spanish (Spain)",
       "Chinese (Simplified)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
       "German",
-      "Russian",
-      "French",
-      "English",
       "Polish",
-      "Korean"
+      "Japanese",
+      "Spanish (Spain)",
+      "Korean",
+      "Portuguese (Brazil)",
+      "English",
+      "Chinese (Traditional)",
+      "French",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -881,157 +745,48 @@
       85797
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
       "Portuguese (Portugal)",
-      "German",
-      "Russian",
-      "Vietnamese",
-      "French",
-      "English",
-      "Polish",
-      "Korean",
-      "Thai"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2024,
-        "m": 12,
-        "d": 13,
-        "date": 1734048000,
-        "status": 3,
-        "platform_name": "Linux",
-        "platform_id": 3
-      },
-      {
-        "category": 0,
-        "y": 2024,
-        "m": 12,
-        "d": 13,
-        "date": 1734048000,
-        "status": 3,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 15,
-        "date": 1797292800,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 15,
-        "date": 1797292800,
-        "status": 6,
-        "platform_name": "Linux",
-        "platform_id": 3
-      }
-    ]
-  },
-  {
-    "id": 138906,
-    "name": "The Invincible",
-    "cover": {
-      "id": 282117,
-      "image_id": "co61ol"
-    },
-    "rating": 71.04203799818512,
-    "first_release_date": 1699228800,
-    "hypes": 16,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      18,
-      20,
-      21,
-      43
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Nintendo Switch"
-    ],
-    "platform_ids": [
-      169,
-      6,
-      167,
-      130
-    ],
-    "genres": [
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      31,
-      32
-    ],
-    "developers": [
-      "Starward Industries"
-    ],
-    "developer_ids": [
-      28008
-    ],
-    "publishers": [
-      "11 bit studios"
-    ],
-    "publisher_ids": [
-      4133
-    ],
-    "languages": [
       "Chinese (Simplified)",
-      "Spanish (Spain)",
-      "Japanese",
-      "Portuguese (Brazil)",
       "German",
-      "Russian",
-      "Turkish",
-      "French",
-      "Ukrainian",
+      "Vietnamese",
+      "Polish",
+      "Japanese",
+      "Thai",
+      "Spanish (Spain)",
+      "Korean",
+      "Portuguese (Brazil)",
       "English",
-      "Italian",
-      "Polish"
+      "Chinese (Traditional)",
+      "French",
+      "Russian"
     ],
     "release_dates": [
       {
         "category": 0,
-        "y": 2023,
-        "m": 11,
-        "d": 6,
-        "date": 1699228800,
-        "status": 6,
-        "platform_name": "PlayStation 5",
-        "platform_id": 167
+        "y": 2024,
+        "m": 12,
+        "d": 13,
+        "date": 1734048000,
+        "status": 3,
+        "platform_name": "Linux",
+        "platform_id": 3
       },
       {
         "category": 0,
-        "y": 2023,
-        "m": 11,
-        "d": 6,
-        "date": 1699228800,
-        "status": 6,
-        "platform_name": "Xbox Series X|S",
-        "platform_id": 169
+        "y": 2024,
+        "m": 12,
+        "d": 13,
+        "date": 1734048000,
+        "status": 3,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
       },
       {
         "category": 0,
-        "y": 2023,
-        "m": 11,
-        "d": 6,
-        "date": 1699228800,
+        "y": 2026,
+        "m": 12,
+        "d": 15,
+        "date": 1797292800,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)",
         "platform_id": 6
@@ -1040,11 +795,11 @@
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 14,
-        "date": 1797206400,
+        "d": 15,
+        "date": 1797292800,
         "status": 6,
-        "platform_name": "Nintendo Switch",
-        "platform_id": 130
+        "platform_name": "Linux",
+        "platform_id": 3
       }
     ]
   }
