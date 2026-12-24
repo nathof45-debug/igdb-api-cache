@@ -114,18 +114,18 @@
       49375
     ],
     "languages": [
-      "Japanese",
-      "Russian",
-      "German",
-      "Chinese (Traditional)",
-      "French",
-      "Italian",
-      "English",
-      "Turkish",
       "Spanish (Spain)",
+      "Turkish",
+      "Italian",
+      "German",
       "Korean",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)"
+      "English",
+      "Russian",
+      "Chinese (Traditional)",
+      "Chinese (Simplified)",
+      "Japanese",
+      "French"
     ],
     "release_dates": [
       {
@@ -187,112 +187,6 @@
         "status": 6,
         "platform_name": "Xbox Series X|S",
         "platform_id": 169
-      }
-    ]
-  },
-  {
-    "id": 249013,
-    "name": "The Precinct",
-    "cover": {
-      "id": 447481,
-      "image_id": "co9la1"
-    },
-    "rating": 58.29281728235429,
-    "first_release_date": 1747094400,
-    "hypes": 37,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      33,
-      38
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      169,
-      508,
-      6,
-      167
-    ],
-    "genres": [
-      "Simulator",
-      "Indie"
-    ],
-    "genre_ids": [
-      13,
-      32
-    ],
-    "developers": [
-      "Fallen Tree Games"
-    ],
-    "developer_ids": [
-      7875
-    ],
-    "publishers": [
-      "Kwalee"
-    ],
-    "publisher_ids": [
-      18643
-    ],
-    "languages": [
-      "Japanese",
-      "Russian",
-      "German",
-      "Chinese (Traditional)",
-      "French",
-      "English",
-      "Spanish (Spain)",
-      "Korean",
-      "Polish",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2025,
-        "m": 5,
-        "d": 13,
-        "date": 1747094400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)",
-        "platform_id": 6
-      },
-      {
-        "category": 0,
-        "y": 2025,
-        "m": 5,
-        "d": 13,
-        "date": 1747094400,
-        "status": 6,
-        "platform_name": "PlayStation 5",
-        "platform_id": 167
-      },
-      {
-        "category": 0,
-        "y": 2025,
-        "m": 5,
-        "d": 13,
-        "date": 1747094400,
-        "status": 6,
-        "platform_name": "Xbox Series X|S",
-        "platform_id": 169
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2",
-        "platform_id": 508
       }
     ]
   }
