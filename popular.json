@@ -53,19 +53,19 @@
       139
     ],
     "languages": [
+      "Russian",
+      "Spanish (Mexico)",
+      "Polish",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "English",
       "Chinese (Traditional)",
       "Japanese",
-      "Spanish (Spain)",
       "Korean",
-      "Portuguese (Brazil)",
-      "Polish",
-      "German",
-      "English",
-      "Russian",
-      "French",
       "Italian",
-      "Spanish (Mexico)"
+      "Portuguese (Brazil)",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -144,15 +144,15 @@
       13020
     ],
     "languages": [
+      "Russian",
+      "Spanish (Spain)",
+      "English",
       "Japanese",
       "Thai",
-      "Spanish (Spain)",
-      "Turkish",
       "Korean",
+      "Turkish",
       "Portuguese (Brazil)",
       "German",
-      "English",
-      "Russian",
       "French"
     ],
     "release_dates": [
@@ -326,26 +326,26 @@
       85242
     ],
     "languages": [
-      "Japanese",
+      "Spanish (Mexico)",
       "Polish",
-      "English",
-      "Italian",
+      "Portuguese (Brazil)",
+      "Portuguese (Portugal)",
       "Chinese (Simplified)",
       "Spanish (Spain)",
-      "Turkish",
-      "Portuguese (Portugal)",
-      "Portuguese (Brazil)",
+      "English",
       "Chinese (Traditional)",
+      "Japanese",
+      "Ukrainian",
+      "Russian",
+      "Dutch",
+      "Korean",
+      "Italian",
       "Vietnamese",
       "Hungarian",
-      "Ukrainian",
-      "Spanish (Mexico)",
-      "Korean",
-      "Dutch",
+      "Czech",
+      "Turkish",
       "German",
-      "Russian",
-      "French",
-      "Czech"
+      "French"
     ],
     "release_dates": [
       {
@@ -414,21 +414,21 @@
       70
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Japanese",
-      "English (UK)",
-      "Spanish (Spain)",
-      "Korean",
-      "Portuguese (Brazil)",
+      "Russian",
       "Dutch",
+      "Spanish (Mexico)",
       "Polish",
-      "German",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
       "English",
       "Chinese (Traditional)",
-      "French",
+      "Japanese",
+      "Korean",
       "Italian",
-      "Russian",
-      "Spanish (Mexico)"
+      "Portuguese (Brazil)",
+      "German",
+      "English (UK)",
+      "French"
     ],
     "release_dates": [
       {
@@ -521,7 +521,7 @@
       "id": 613586,
       "image_id": "cod5g2"
     },
-    "rating": 72.20362580072766,
+    "rating": 72.11524973827467,
     "first_release_date": 1793750400,
     "hypes": 8,
     "status": 4,
@@ -564,11 +564,11 @@
       13122
     ],
     "languages": [
+      "Russian",
       "Spanish (Spain)",
+      "English",
       "Portuguese (Brazil)",
       "German",
-      "English",
-      "Russian",
       "French"
     ],
     "release_dates": [
@@ -638,16 +638,16 @@
       79243
     ],
     "languages": [
+      "Russian",
       "Chinese (Simplified)",
+      "English",
+      "Chinese (Traditional)",
       "Japanese",
       "Thai",
       "Korean",
       "Portuguese (Brazil)",
       "German",
-      "English",
-      "Chinese (Traditional)",
-      "French",
-      "Russian"
+      "French"
     ],
     "release_dates": [
       {
@@ -718,10 +718,10 @@
       83361
     ],
     "languages": [
-      "Chinese (Simplified)",
       "Vietnamese",
-      "English",
-      "Portuguese (Brazil)"
+      "Chinese (Simplified)",
+      "Portuguese (Brazil)",
+      "English"
     ],
     "release_dates": [
       {
@@ -795,21 +795,21 @@
       48816
     ],
     "languages": [
-      "Japanese",
-      "Chinese (Simplified)",
-      "Chinese (Traditional)",
-      "Thai",
-      "Spanish (Spain)",
-      "Turkish",
-      "Korean",
-      "Portuguese (Brazil)",
-      "Polish",
-      "German",
-      "English",
       "Russian",
-      "French",
+      "Spanish (Mexico)",
+      "Polish",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Thai",
+      "Turkish",
       "Italian",
-      "Spanish (Mexico)"
+      "Portuguese (Brazil)",
+      "Korean",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -997,6 +997,86 @@
     ]
   },
   {
+    "id": 357446,
+    "name": "My Femboy Roommate: Special Weekend",
+    "cover": {
+      "id": 485281,
+      "image_id": "coaeg1"
+    },
+    "rating": null,
+    "first_release_date": 1798675200,
+    "hypes": 9,
+    "status": null,
+    "follows": null,
+    "themes": [
+      27,
+      42,
+      44
+    ],
+    "pop_score": 0.000362824206241,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Simulator",
+      "Indie",
+      "Visual Novel"
+    ],
+    "genre_ids": [
+      13,
+      32,
+      34
+    ],
+    "developers": [
+      "Softboi Games"
+    ],
+    "developer_ids": [
+      65523
+    ],
+    "publishers": [
+      "Softboi Games"
+    ],
+    "publisher_ids": [
+      65523
+    ],
+    "languages": [
+      "Polish",
+      "Portuguese (Brazil)",
+      "Portuguese (Portugal)",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Thai",
+      "Ukrainian",
+      "Russian",
+      "Korean",
+      "Italian",
+      "Vietnamese",
+      "Czech",
+      "Turkish",
+      "Arabic",
+      "German",
+      "French"
+    ],
+    "release_dates": [
+      {
+        "category": 2,
+        "y": 2026,
+        "m": 12,
+        "d": 31,
+        "date": 1798675200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      }
+    ]
+  },
+  {
     "id": 438679,
     "name": "YANA: You Are Not Alone",
     "cover": {
@@ -1155,19 +1235,19 @@
       79015
     ],
     "languages": [
-      "Japanese",
+      "Russian",
+      "Polish",
       "Chinese (Simplified)",
       "Spanish (Spain)",
-      "Turkish",
-      "Korean",
-      "Portuguese (Brazil)",
-      "Polish",
-      "German",
       "English",
+      "Japanese",
       "Ukrainian",
-      "Russian",
-      "French",
-      "Italian"
+      "Korean",
+      "Italian",
+      "Portuguese (Brazil)",
+      "Turkish",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -1248,14 +1328,14 @@
       74584
     ],
     "languages": [
+      "Russian",
+      "Portuguese (Portugal)",
+      "Spanish (Mexico)",
       "Chinese (Simplified)",
       "Spanish (Spain)",
-      "Korean",
-      "Portuguese (Portugal)",
-      "Portuguese (Brazil)",
       "English",
-      "Russian",
-      "Spanish (Mexico)"
+      "Korean",
+      "Portuguese (Brazil)"
     ],
     "release_dates": [
       {
@@ -1334,17 +1414,17 @@
       69907
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Japanese",
-      "Spanish (Spain)",
-      "Korean",
-      "Portuguese (Brazil)",
       "Polish",
-      "German",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
       "English",
       "Chinese (Traditional)",
+      "Japanese",
       "Ukrainian",
-      "Italian"
+      "Korean",
+      "Italian",
+      "Portuguese (Brazil)",
+      "German"
     ],
     "release_dates": [
       {
@@ -1458,20 +1538,20 @@
       28196
     ],
     "languages": [
-      "Japanese",
-      "Chinese (Simplified)",
-      "Chinese (Traditional)",
-      "Thai",
-      "Vietnamese",
-      "Spanish (Spain)",
-      "Turkish",
-      "Korean",
-      "Portuguese (Brazil)",
-      "German",
-      "English",
       "Russian",
-      "French",
-      "Italian"
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Thai",
+      "Korean",
+      "Italian",
+      "Portuguese (Brazil)",
+      "Turkish",
+      "Vietnamese",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -1525,15 +1605,15 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
+      "Russian",
       "Chinese (Simplified)",
-      "Japanese",
       "Spanish (Spain)",
-      "Turkish",
+      "English",
+      "Japanese",
       "Korean",
+      "Turkish",
       "Portuguese (Brazil)",
       "German",
-      "English",
-      "Russian",
       "French"
     ],
     "release_dates": [
@@ -1608,20 +1688,20 @@
       40242
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "Thai",
-      "Vietnamese",
-      "Spanish (Spain)",
-      "Turkish",
-      "Korean",
       "Portuguese (Portugal)",
-      "German",
-      "English",
       "Russian",
-      "French",
-      "Italian"
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Thai",
+      "German",
+      "Korean",
+      "Turkish",
+      "Italian",
+      "Vietnamese",
+      "French"
     ],
     "release_dates": [
       {
@@ -1692,10 +1772,10 @@
       19094
     ],
     "languages": [
-      "Chinese (Traditional)",
+      "Korean",
       "Chinese (Simplified)",
       "Japanese",
-      "Korean"
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -1790,24 +1870,24 @@
       80366
     ],
     "languages": [
-      "Japanese",
-      "Chinese (Simplified)",
-      "Finnish",
-      "Spanish (Spain)",
-      "Turkish",
-      "Hungarian",
-      "Korean",
-      "Swedish",
-      "Portuguese (Brazil)",
-      "Polish",
-      "German",
-      "English",
-      "Ukrainian",
       "Russian",
+      "Spanish (Mexico)",
+      "Polish",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "English",
       "Czech",
-      "French",
+      "Swedish",
+      "Japanese",
+      "Ukrainian",
+      "Finnish",
+      "Korean",
       "Italian",
-      "Spanish (Mexico)"
+      "Portuguese (Brazil)",
+      "Turkish",
+      "German",
+      "French",
+      "Hungarian"
     ],
     "release_dates": [
       {
@@ -1861,18 +1941,18 @@
       16360
     ],
     "languages": [
-      "Japanese",
-      "Chinese (Simplified)",
-      "Chinese (Traditional)",
-      "Spanish (Spain)",
-      "Korean",
       "Portuguese (Portugal)",
-      "Polish",
-      "German",
-      "English",
       "Russian",
-      "French",
-      "Italian"
+      "Polish",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Korean",
+      "Italian",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -1998,18 +2078,18 @@
       104
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Chinese (Traditional)",
-      "Japanese",
-      "Spanish (Spain)",
-      "Portuguese (Brazil)",
+      "Russian",
       "Dutch",
       "Polish",
-      "German",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
       "English",
-      "Russian",
-      "French",
-      "Italian"
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "Portuguese (Brazil)",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -2189,31 +2269,31 @@
       86963
     ],
     "languages": [
-      "Japanese",
-      "Finnish",
       "Polish",
-      "English",
-      "Italian",
-      "Arabic",
+      "Portuguese (Brazil)",
+      "Danish",
+      "Portuguese (Portugal)",
+      "Norwegian",
       "Chinese (Simplified)",
       "Spanish (Spain)",
-      "Turkish",
-      "Danish",
-      "Portuguese (Brazil)",
-      "Portuguese (Portugal)",
+      "English",
       "Chinese (Traditional)",
-      "Norwegian",
+      "Japanese",
+      "Thai",
+      "Ukrainian",
+      "Russian",
+      "Dutch",
+      "Korean",
+      "Italian",
       "Vietnamese",
       "Hungarian",
       "Swedish",
-      "Ukrainian",
-      "Thai",
-      "Korean",
-      "Dutch",
+      "Czech",
+      "Finnish",
+      "Turkish",
+      "Arabic",
       "German",
-      "Russian",
-      "French",
-      "Czech"
+      "French"
     ],
     "release_dates": [
       {
@@ -2332,6 +2412,64 @@
     ]
   },
   {
+    "id": 391173,
+    "name": "Bhangarh: The Untold Story",
+    "cover": {
+      "id": 584173,
+      "image_id": "cocir1"
+    },
+    "rating": null,
+    "first_release_date": 1798675200,
+    "hypes": 3,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      19
+    ],
+    "pop_score": 0.000121665602093,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Puzzle",
+      "Strategy",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      9,
+      15,
+      31,
+      32
+    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "German",
+      "Italian",
+      "French",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 2,
+        "y": 2026,
+        "m": 12,
+        "d": 31,
+        "date": 1798675200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)",
+        "platform_id": 6
+      }
+    ]
+  },
+  {
     "id": 314449,
     "name": "Hela: Of Mice & Magic",
     "cover": {
@@ -2390,18 +2528,18 @@
       57363
     ],
     "languages": [
-      "Japanese",
+      "Russian",
       "Chinese (Simplified)",
       "Spanish (Spain)",
-      "Korean",
-      "French",
-      "Portuguese (Brazil)",
-      "German",
       "English",
       "Chinese (Traditional)",
+      "Japanese",
       "Ukrainian",
+      "Korean",
       "Italian",
-      "Russian"
+      "Portuguese (Brazil)",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -2491,20 +2629,20 @@
       39234
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "Japanese",
-      "Thai",
-      "Spanish (Spain)",
-      "Turkish",
-      "Korean",
-      "Portuguese (Brazil)",
+      "Russian",
       "Dutch",
       "Polish",
-      "German",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
       "English",
-      "Russian",
-      "French",
-      "Italian"
+      "Japanese",
+      "Thai",
+      "Korean",
+      "Italian",
+      "Portuguese (Brazil)",
+      "Turkish",
+      "German",
+      "French"
     ],
     "release_dates": [
       {
